@@ -1,0 +1,23 @@
+ignore:
+  pattern:
+  - AUTHORS
+  - NEWS
+  - README
+  - ChangeLog
+  - INSTALL
+  - doc/HACKING
+  - doc/DCO
+  - /debian/
+  - ltmain.sh
+  - Makefile
+  - Makefile.in
+  - /config(.guess|ure|.h.in)
+  - aclocal.m4
+  - tests/13CBE3758AFE42B5E5E2AE4CED27AFA455E3F87F
+  - tests/13CD0F3BDF24BE53FE192D62F18737256FF6E4FD
+  - tests/76F7E2B35832976B50A27A282D9B87E44577EB66
+  - tests/7A030357C0F253A5BBCD282FFC4E521B37558F5C
+  - tests/A0747D5F9425E6664F4FFBEED20FBCA79FDED2BD
+
+  suffixes:
+  - pyc

@@ -1,0 +1,18 @@
+#!/usr/bin/make -f
+
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+
+include /usr/share/dpkg/architecture.mk
+
+# python3.X, see pybuild for their meaning.
+export _PYTHON_HOST_PLATFORM:=${DEB_HOST_ARCH_OS}-${DEB_HOST_ARCH}
+ifneq ($(DEB_BUILD_ARCH),$(DEB_HOST_ARCH))
+	export _PYTHON_SYSCONFIGDATA_NAME:=_sysconfigdata__${DEB_HOST_ARCH_OS}_${DEB_HOST_MULTIARCH}
+endif
+
+execute_after_dh_auto_install:
+	find debian/python3-gpg -name '*.pyc' -delete
+	find debian/python3-gpg -name '__pycache__' -execdir rm -rf {} +
+
+%:
+	dh $@ --builddirectory=build --with python3

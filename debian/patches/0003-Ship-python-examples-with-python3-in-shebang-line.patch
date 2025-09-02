@@ -1,0 +1,153 @@
+From: Daniel Kahn Gillmor <dkg@fifthhorseman.net>
+Date: Tue, 16 Feb 2021 19:10:28 -0500
+Subject: Ship python examples with python3 in shebang line
+
+See discussion at #982630 and
+https://www.python.org/dev/peps/pep-0394/#recommendation :
+
+> When packaging third party Python scripts, distributors are
+> encouraged to change less specific shebangs to more specific
+> ones. This ensures software is used with the latest version of
+> Python available, and it can remove a dependency on Python
+> 2. The details on what specifics to set are left to the
+> distributors; though. Example specifics could include:
+>
+> - Changing python shebangs to python3 when Python 3.x is
+>   supported.
+
+Forwarded: not-needed
+---
+ examples/assuan.py                   | 2 +-
+ examples/decryption-filter.py        | 2 +-
+ examples/delkey.py                   | 2 +-
+ examples/exportimport.py             | 2 +-
+ examples/genkey.py                   | 2 +-
+ examples/inter-edit.py               | 2 +-
+ examples/low_level-encrypt_to_all.py | 2 +-
+ examples/sign.py                     | 2 +-
+ examples/signverify.py               | 2 +-
+ examples/simple.py                   | 2 +-
+ examples/testCMSgetkey.py            | 2 +-
+ examples/verifydetails.py            | 2 +-
+ 12 files changed, 12 insertions(+), 12 deletions(-)
+
+diff --git a/examples/assuan.py b/examples/assuan.py
+index 84f5ff0..317f5b5 100755
+--- a/examples/assuan.py
++++ b/examples/assuan.py
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python
++#!/usr/bin/env python3
+ #
+ # Copyright (C) 2016 g10 Code GmbH
+ #
+diff --git a/examples/decryption-filter.py b/examples/decryption-filter.py
+index d0fc3a4..99f4240 100755
+--- a/examples/decryption-filter.py
++++ b/examples/decryption-filter.py
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python
++#!/usr/bin/env python3
+ #
+ # Copyright (C) 2016, 2018 g10 Code GmbH
+ #
+diff --git a/examples/delkey.py b/examples/delkey.py
+index f0411f4..823f384 100755
+--- a/examples/delkey.py
++++ b/examples/delkey.py
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python
++#!/usr/bin/env python3
+ #
+ # Copyright (C) 2016 g10 Code GmbH
+ # Copyright (C) 2004,2008 Igor Belyi <belyi@users.sourceforge.net>
+diff --git a/examples/exportimport.py b/examples/exportimport.py
+index 235d570..9c811e8 100755
+--- a/examples/exportimport.py
++++ b/examples/exportimport.py
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python
++#!/usr/bin/env python3
+ #
+ # Copyright (C) 2016 g10 Code GmbH
+ # Copyright (C) 2004,2008 Igor Belyi <belyi@users.sourceforge.net>
+diff --git a/examples/genkey.py b/examples/genkey.py
+index 5df6476..bbc03a3 100755
+--- a/examples/genkey.py
++++ b/examples/genkey.py
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python
++#!/usr/bin/env python3
+ #
+ # Copyright (C) 2016 g10 Code GmbH
+ # Copyright (C) 2004 Igor Belyi <belyi@users.sourceforge.net>
+diff --git a/examples/inter-edit.py b/examples/inter-edit.py
+index 2fd74c2..e89d55a 100755
+--- a/examples/inter-edit.py
++++ b/examples/inter-edit.py
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python
++#!/usr/bin/env python3
+ #
+ # Copyright (C) 2016 g10 Code GmbH
+ # Copyright (C) 2005 Igor Belyi <belyi@users.sourceforge.net>
+diff --git a/examples/low_level-encrypt_to_all.py b/examples/low_level-encrypt_to_all.py
+index edd0197..7e9c6f4 100755
+--- a/examples/low_level-encrypt_to_all.py
++++ b/examples/low_level-encrypt_to_all.py
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python
++#!/usr/bin/env python3
+ #
+ # Copyright (C) 2016 g10 Code GmbH
+ # Copyright (C) 2008 Igor Belyi <belyi@users.sourceforge.net>
+diff --git a/examples/sign.py b/examples/sign.py
+index 079ccde..4c9e587 100755
+--- a/examples/sign.py
++++ b/examples/sign.py
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python
++#!/usr/bin/env python3
+ #
+ # Copyright (C) 2016 g10 Code GmbH
+ # Copyright (C) 2002 John Goerzen <jgoerzen@complete.org>
+diff --git a/examples/signverify.py b/examples/signverify.py
+index c9c6edd..8cf7932 100755
+--- a/examples/signverify.py
++++ b/examples/signverify.py
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python
++#!/usr/bin/env python3
+ #
+ # Copyright (C) 2016 g10 Code GmbH
+ # Copyright (C) 2004,2008 Igor Belyi <belyi@users.sourceforge.net>
+diff --git a/examples/simple.py b/examples/simple.py
+index d2e7c07..2defb01 100755
+--- a/examples/simple.py
++++ b/examples/simple.py
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python
++#!/usr/bin/env python3
+ #
+ # Copyright (C) 2016 g10 Code GmbH
+ # Copyright (C) 2005 Igor Belyi <belyi@users.sourceforge.net>
+diff --git a/examples/testCMSgetkey.py b/examples/testCMSgetkey.py
+index 9b5a526..c5b1f21 100755
+--- a/examples/testCMSgetkey.py
++++ b/examples/testCMSgetkey.py
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python
++#!/usr/bin/env python3
+ #
+ # Copyright (C) 2016 g10 Code GmbH
+ # Copyright (C) 2008 Bernhard Reiter <bernhard@intevation.de>
+diff --git a/examples/verifydetails.py b/examples/verifydetails.py
+index 3733486..1bf2e48 100755
+--- a/examples/verifydetails.py
++++ b/examples/verifydetails.py
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python
++#!/usr/bin/env python3
+ #
+ # Copyright (C) 2016 g10 Code GmbH
+ # Copyright (C) 2004,2008 Igor Belyi <belyi@users.sourceforge.net>

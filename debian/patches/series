@@ -1,0 +1,5 @@
+0001-Remove-upstream-git-fanciness.patch
+0003-Ship-python-examples-with-python3-in-shebang-line.patch
+0004-Avoid-the-hardcoded-list-of-Python-versions.patch
+0007-lang-python-tests-Fix-FTBFS-caused-by-missing-PYTHON.patch
+0020-python3-setuptools.diff

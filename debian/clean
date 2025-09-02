@@ -1,0 +1,8 @@
+configure
+tests/__pycache__/
+tests/S.*
+tests/support.pyc
+*/*/*/Makefile.in
+*/*/Makefile.in
+*/Makefile.in
+Makefile.in
