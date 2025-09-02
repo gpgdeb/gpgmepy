@@ -1,0 +1,33 @@
+Noteworthy changes in version 2.0.0 (2025-06-17)
+-------------------------------------------------
+
+ * Python 3.13 is now supported.
+
+ * Project metadata has been migrated to pyproject.toml.
+
+ * Issues with make sdist have been resolved.
+
+ * Compiler warnings have been fixed.
+
+ * Uninstall issues on Debian-based systems have been addressed.
+
+ * swig has been added to build requirements.
+
+ * Header search has been improved to include /usr/include.
+
+ * Python 2 and 3.8 support has been removed.
+
+
+Noteworthy changes in version 1.24.x and earlier can be found in the
+NEWS file of gpgme.
+
+
+ Copyright 2024 g10 Code GmbH
+
+ This file is free software; as a special exception the author gives
+ unlimited permission to copy and/or distribute it, with or without
+ modifications, as long as this notice is preserved.
+
+ This file is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY, to the extent permitted by law; without even the
+ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
