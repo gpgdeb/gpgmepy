@@ -3,3 +3,4 @@
 0004-Avoid-the-hardcoded-list-of-Python-versions.patch
 0007-lang-python-tests-Fix-FTBFS-caused-by-missing-PYTHON.patch
 0020-python3-setuptools.diff
+0030-increase-buffer-of-python-test.patch

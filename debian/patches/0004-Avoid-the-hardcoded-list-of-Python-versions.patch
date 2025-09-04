@@ -12,9 +12,7 @@ Forwarded: not-needed
 
 --- a/configure.ac
 +++ b/configure.ac
-@@ -318,10 +318,14 @@ else
- 
-     # Remove duplicates.
+@@ -334,6 +334,10 @@ else
      PYTHONS="$(echo $PYTHONS | tr '[[:space:]]' '\n' | sort | uniq | tr '\n' ' ' | sed -e 's/ $//')"
      PYTHON_VERSIONS="$(echo $PYTHON_VERSIONS | tr '[[:space:]]' '\n' | sort | uniq | tr '\n' ' ' | sed -e 's/ $//')"
  
@@ -25,5 +23,3 @@ Forwarded: not-needed
      if test -z "$PYTHON_VERSIONS"; then
          AC_MSG_ERROR([[
  ***
- *** Please install the python development packages.
- ***]])

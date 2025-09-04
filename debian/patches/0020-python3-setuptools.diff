@@ -13,11 +13,9 @@ Last-Update: 2023-10-28
  lang/python/Makefile.am | 3 ++-
  1 file changed, 2 insertions(+), 1 deletion(-)
 
-diff --git a/Makefile.am b/lang/python/Makefile.am
-index 68b98e8..0e08c36 100644
 --- a/Makefile.am
 +++ b/Makefile.am
-@@ -96,7 +96,8 @@ install-exec-local:
+@@ -120,7 +120,8 @@ install-exec-local:
  	  build \
  	  --build-base="$$(basename "$${PYTHON}")-gpg" \
  	  install \
